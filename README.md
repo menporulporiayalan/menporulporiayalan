@@ -6,7 +6,7 @@ I’m a developer and podcaster from Bengaluru. I love travelling, building litt
 ## A few things I’m into
 
 - 💻 I write code for work and for fun. Sometimes the fun stuff ends up on my desktop.
-- 🤖 I Love automate the workflows and cleanup the manual process through **AI agent harness**. Lately I’ve been digging into **context engineering**, **tool orchestration** and **agent evals**.
+- 🤖 I love using an **AI agent harness** to automate workflows and simplify manual tasks. Lately, I’ve been digging into **context engineering**, **tool orchestration** and **agent evals**.
 - 🛒 At work, I spend a lot of time figuring out what happens after you click **Buy now**.
 - 🛠️ I like building open-source tools I’ll actually use and helping out with the ones I already love.
 - 🛞 Bikes, cars, trains… if it has wheels, I’m curious about it.
