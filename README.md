@@ -2,9 +2,9 @@
 
 I’m a developer in Bengaluru. I’ve spent 10 years building software, much of it for the messy parts of commerce that come after someone clicks **Buy now**.
 
-One problem I’ve worked on is keeping inventory in sync across marketplaces. When two stores sell the last item at nearly the same time, which order gets it? And when one store sends the same update twice, how do you keep the numbers right?
+I build inventory, accounting and reporting tools with **Python, Ruby, Rails, PostgreSQL and JavaScript**. My team uses Bitbucket for our day-to-day work. Here on GitHub, I build tools I want to use and contribute to projects I rely on.
 
-I build inventory, accounting and reporting tools with **Ruby, Rails, PostgreSQL and JavaScript**. My team uses Bitbucket for our day-to-day work. Here on GitHub, I build tools I want to use and contribute to projects I rely on.
+I’m also a podcaster. I love travelling and can spend hours researching anything with wheels, from bikes and cars to trains.
 
 ## Things I’ve built
 
