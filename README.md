@@ -1,6 +1,5 @@
 # 👋 Hey, I’m Eby!
 
-😾 [Sourpuss Weather](https://github.com/menporulporiayalan/omarchy-sourpuss-weather) · 🖥️ [ebydash](https://github.com/menporulporiayalan/ebydash) · 🧰 [More projects](https://github.com/menporulporiayalan?tab=repositories&type=source)
 
 I’m a developer and podcaster from Bengaluru. I love travelling, building little tools and looking up “just one thing” about a train. Three hours later, I know how the brakes work.
 
