@@ -1,25 +1,22 @@
-# Hi, I’m Eby
+# 👋 Hey, I’m Eby!
 
-I’m a developer in Bengaluru. I’ve spent 10 years building software, much of it for the messy parts of commerce that come after someone clicks **Buy now**.
+😾 [Sourpuss Weather](https://github.com/menporulporiayalan/omarchy-sourpuss-weather) · 🖥️ [ebydash](https://github.com/menporulporiayalan/ebydash) · 🧰 [More projects](https://github.com/menporulporiayalan?tab=repositories&type=source)
 
-I build inventory, accounting and reporting tools with **Python, Ruby, Rails, PostgreSQL and JavaScript**. My team uses Bitbucket for our day-to-day work. Here on GitHub, I build tools I want to use and contribute to projects I rely on.
+I’m a developer and podcaster from Bengaluru. I love travelling, building little tools and looking up “just one thing” about a train. Three hours later, I know how the brakes work.
 
-I’m also a podcaster. I love travelling and can spend hours researching anything with wheels, from bikes and cars to trains.
+## A few things I’m into
 
-## Things I’ve built
+- 💻 I write code for work and for fun. Sometimes the fun stuff ends up on my desktop.
+- 🛒 At work, I spend a lot of time figuring out what happens after you click **Buy now**.
+- 🛠️ I like building open-source tools I’ll actually use and helping out with the ones I already love.
+- 🛞 Bikes, cars, trains… if it has wheels, I’m curious about it.
 
-### [Sourpuss Weather](https://github.com/menporulporiayalan/omarchy-sourpuss-weather)
+## 😾 Meet my weather cat
 
-A pixel cat with strong opinions about the weather on my Linux desktop. It once complained about sunshine at midnight. Now it checks local sunrise and sunset, and occasionally blames the moon.
+I missed a weather app I used on Android, so I gave my Linux desktop a grumpy little forecaster. My favourite review of a cloudy day?
 
-[![A pixel cat says “Half a moon, a whole sky full of dirty dishwater.”](https://raw.githubusercontent.com/menporulporiayalan/omarchy-sourpuss-weather/8dafe4977b7ca79b9af8d1e4a8c38078e1eefe8f/preview.png)](https://github.com/menporulporiayalan/omarchy-sourpuss-weather)
+> The sky looks like the water you rinsed the mop in.
 
-[Watch the demo](https://github.com/menporulporiayalan/omarchy-sourpuss-weather/blob/main/preview.gif) · [See the daylight and moon phase tests](https://github.com/menporulporiayalan/omarchy-sourpuss-weather/blob/main/test-mood.cjs)
+[![Sourpuss Weather showing three of the cat’s forecasts](https://raw.githubusercontent.com/menporulporiayalan/omarchy-sourpuss-weather/8dafe4977b7ca79b9af8d1e4a8c38078e1eefe8f/preview.gif)](https://github.com/menporulporiayalan/omarchy-sourpuss-weather)
 
-### [ebydash](https://github.com/menporulporiayalan/ebydash)
-
-A Python terminal dashboard inspired by LazyGit. I wanted to see my changes, diffs, branches and system stats without hopping between windows.
-
-## Working together
-
-I’m interested in small developer tools, reliable APIs and useful fixes to the software I use. If you’ve found a bug in one of my projects, open an issue with what you tried and what happened. A good reproduction is a contribution I appreciate.
+What would the cat say about the weather where you live? [Send me your best one-liner.](https://github.com/menporulporiayalan/omarchy-sourpuss-weather/issues/new)
